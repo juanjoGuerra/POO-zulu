@@ -1,0 +1,14 @@
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\bin\Debug\net10.0\MiProyecto.exe
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\bin\Debug\net10.0\MiProyecto.deps.json
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\bin\Debug\net10.0\MiProyecto.runtimeconfig.json
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\bin\Debug\net10.0\MiProyecto.dll
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\bin\Debug\net10.0\MiProyecto.pdb
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\obj\Debug\net10.0\MiProyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\obj\Debug\net10.0\MiProyecto.AssemblyInfoInputs.cache
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\obj\Debug\net10.0\MiProyecto.AssemblyInfo.cs
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\obj\Debug\net10.0\MiProyecto.csproj.CoreCompileInputs.cache
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\obj\Debug\net10.0\MiProyecto.dll
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\obj\Debug\net10.0\refint\MiProyecto.dll
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\obj\Debug\net10.0\MiProyecto.pdb
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\obj\Debug\net10.0\MiProyecto.genruntimeconfig.cache
+C:\Users\JuanJ\OneDrive\Desktop\mi proyecto\MiProyecto\obj\Debug\net10.0\ref\MiProyecto.dll
